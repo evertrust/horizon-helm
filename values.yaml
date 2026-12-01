@@ -908,7 +908,7 @@ backup:
   image:
     registry: quay.io/evertrust
     repository: toolbox
-    tag: v0.6.1
+    tag: 1.1.0
     pullPolicy: IfNotPresent
     pullSecrets: []
   ## Configure Pods Security Context
