@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.3.10](https://github.com/evertrust/horizon-helm/compare/v2.3.9...v2.3.10) (2026-12-01)
+
+
+### Bug Fixes
+
+* bump toolbox to 1.1.0 ([#354](https://github.com/evertrust/horizon-helm/issues/354)) ([0e5ef0f](https://github.com/evertrust/horizon-helm/commit/0e5ef0f629f856f14951ebe53974391565e91ee8))
+
 ## [2.3.9](https://github.com/evertrust/horizon-helm/compare/v2.3.8...v2.3.9) (2026-11-23)
 
 
