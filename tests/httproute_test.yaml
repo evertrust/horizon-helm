@@ -306,6 +306,36 @@ tests:
           path: spec.rules[1].filters[1]
         documentIndex: 2
 
+  - it: should render public filters on the public route only
+    template: httproute.yml
+    values:
+      - ./values/route.yaml
+    set:
+      route.publicPaths:
+        - /.well-known/est
+      route.publicFilters:
+        - type: RequestHeaderModifier
+          requestHeaderModifier:
+            set:
+              - name: x-release
+                value: "{{ .Release.Name }}"
+    asserts:
+      - notExists:
+          path: spec.rules[0].filters
+        documentIndex: 0
+      - equal:
+          path: spec.rules[0].filters
+          value:
+            - type: RequestHeaderModifier
+              requestHeaderModifier:
+                set:
+                  - name: x-release
+                    value: horizon
+        documentIndex: 1
+      - notExists:
+          path: spec.rules[0].filters
+        documentIndex: 2
+
   - it: should use route.path on the protectable route
     template: httproute.yml
     values:
