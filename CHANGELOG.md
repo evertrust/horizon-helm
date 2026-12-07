@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.23](https://github.com/evertrust/horizon-helm/compare/v2.0.22...v2.0.23) (2026-12-07)
+
+
+### Bug Fixes
+
+* add route.publicFilters to set filters on the public route (backport of [#363](https://github.com/evertrust/horizon-helm/issues/363)) ([#365](https://github.com/evertrust/horizon-helm/issues/365)) ([7fa795c](https://github.com/evertrust/horizon-helm/commit/7fa795c9e37f4c7059bb0c159721d5a3170d7571))
+* bump toolbox to 1.1.0 ([#353](https://github.com/evertrust/horizon-helm/issues/353)) ([d9113b6](https://github.com/evertrust/horizon-helm/commit/d9113b6ca184d4d40a12bc3ae84c84646df11f10))
+
 ## [2.0.22](https://github.com/evertrust/horizon-helm/compare/v2.0.21...v2.0.22) (2026-11-23)
 
 
