@@ -448,6 +448,17 @@ route:
   ##           value: some-value
   ##
   filters: []
+  ## Extra filters applied to the public route, for instance to forward a client certificate header
+  ## to protocol endpoints listed in route.publicPaths. Rendered as a template.
+  ## @example
+  ## publicFilters:
+  ##   - type: RequestHeaderModifier
+  ##     requestHeaderModifier:
+  ##       set:
+  ##         - name: ssl-client-cert
+  ##           value: "%DOWNSTREAM_PEER_CERT%"
+  ##
+  publicFilters: []
   ## Path prefixes that must bypass any access policy, served on the <fullname>-public route over
   ## HTTPS and plain HTTP. Empty by default: nothing bypasses the access policy. Protocol endpoints
   ## such as /intune, /jamf, /.well-known/est, /acme or /.well-known/cmp can be listed here when
