@@ -474,6 +474,18 @@ route:
   ##           value: some-value
   ##
   filters: []
+  ## @param route.publicFilters Extra filters applied to the public route only
+  ## Extra filters applied to the public route, for instance to forward a client certificate header
+  ## to protocol endpoints listed in route.publicPaths. Rendered as a template.
+  ## @example
+  ## publicFilters:
+  ##   - type: RequestHeaderModifier
+  ##     requestHeaderModifier:
+  ##       set:
+  ##         - name: ssl-client-cert
+  ##           value: "%DOWNSTREAM_PEER_CERT%"
+  ##
+  publicFilters: []
   ## @param route.publicPaths Path prefixes that bypass any access policy, served on <fullname>-public over HTTPS and HTTP
   ## Path prefixes that must bypass any access policy, served on the <fullname>-public route over
   ## HTTPS and plain HTTP. Empty by default: nothing bypasses the access policy. Protocol endpoints
