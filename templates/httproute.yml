@@ -50,6 +50,9 @@ spec:
             type: PathPrefix
             value: {{ . | quote }}
         {{- end }}
+      {{- if .Values.route.publicFilters }}
+      filters: {{- include "common.tplvalues.render" (dict "value" .Values.route.publicFilters "context" $) | nindent 8 }}
+      {{- end }}
       backendRefs: {{- toYaml $backendRefs | nindent 8 }}
 {{- end }}
 {{- if .Values.route.http.parentRefs }}
