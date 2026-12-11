@@ -54,7 +54,7 @@ commonAnnotations: {}
 image:
   registry: registry.evertrust.io
   repository: horizon
-  tag: 2.8.14
+  tag: 2.8.15
   flavor: ""
   pullPolicy: IfNotPresent
   pullSecrets: []
@@ -830,7 +830,7 @@ upgrade:
   image:
     registry: registry.evertrust.io
     repository: horizon-migration
-    tag: 1.47.0
+    tag: 1.50.0
     pullPolicy: IfNotPresent
     pullSecrets: []
   ## horizon-migration container resource requests and limits
