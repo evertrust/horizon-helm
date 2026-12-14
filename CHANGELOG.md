@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.6.8](https://github.com/evertrust/horizon-helm/compare/v2.6.7...v2.6.8) (2026-12-14)
+
+
+### Bug Fixes
+
+* bump horizon to 2.11.5 and horizon-migration to 1.50.0 ([#374](https://github.com/evertrust/horizon-helm/issues/374)) ([ca337d9](https://github.com/evertrust/horizon-helm/commit/ca337d9bbc974d4ed8a855f0895f4b80c3b99349))
+
 ## [2.6.7](https://github.com/evertrust/horizon-helm/compare/v2.6.6...v2.6.7) (2026-12-07)
 
 
